@@ -1,0 +1,102 @@
+{
+  "code" : 0,
+  "is_server_open" : true,
+  "is_firewall_open" : false,
+  "need_track_hotupdate" : true,
+  "min_hint_size"        : 1.0,
+  "billboard_cdn_url"    : "https://dl-tata.freefireind.in/common/OB55/CSH/patchupdate/indnbgiuabA101.ff_extend;https://dl-tata.freefireind.in/common/OB55/CSH/patchupdate/indnbgiuabA102.ff_extend;https://dl-tata.freefireind.in/common/OB55/CSH/patchupdate/indnbgiuabA103.ff_extend;https://dl-tata.freefireind.in/common/OB55/CSH/patchupdate/indnbgiuabA104.ff_extend;https://dl-tata.freefireind.in/common/OB55/CSH/patchupdate/indnbgiuabA105.ff_extend",
+  "billboard_msg"        : "",
+  "patchnote_url"        : "https://dl-tata.freefireind.in/common/web_event/aswqooiwd/JQ3azJQJ.html?lang=en",
+  "web_url"              : "",
+  "billboard_bg_url"     : "https://dl.cdn.freefiremobile.com/common/OB23/version/Patch_Bg.png",
+  "max_store"            : "",
+  "max_web"              : "",
+  "max_video"            : "",
+  "remote_version"       : "1.123.18",
+  "remote_option_version" : "optionallocres:49|optionalavatarres:757|optionalclothres:1184|optionalfootballres:27|optionalfullscreencgres:319|optionalhuntinggroundres:246|optionalinfection:125|optionalingameres:516|optionallobbyres:667|optionallonewolfres:86|optionallonewolfstrikeoutres:59|optionalludores:42|optionalmap1res:391|optionalmap2res:156|optionalmap4res:139|optionalmaphippores:118|optionalmapres:360|optionalnewblast:163|optionalpetres:943|optionalrushb:108|optionalrushingpetsres:84|optionalsnowduelres:65|optionalsocialres:223|optionaltrainingres:302|optionalugcres:860|optionalvoiceres:349|optionalwerewolves:153|optionalwerunres:92|optionalmapponyres:204|optionalugcoldparadiseres:34|optionalmultiregionres:29",
+  "remote_option_version_astc" : "optionallocres:49|optionalavatarres:719|optionalclothres:1184|optionalfootballres:29|optionalfullscreencgres:306|optionalhuntinggroundres:216|optionalinfection:124|optionalingameres:476|optionallobbyres:668|optionallonewolfres:206|optionallonewolfstrikeoutres:155|optionalludores:175|optionalmap1res:391|optionalmap2res:192|optionalmap4res:175|optionalmaphippores:120|optionalmapres:394|optionalnewblast:162|optionalpetres:943|optionalrushb:241|optionalrushingpetsres:217|optionalsnowduelres:65|optionalsocialres:215|optionaltrainingres:274|optionalugcres:802|optionalvoiceres:384|optionalwerewolves:286|optionalwerunres:81|optionalmapponyres:204|optionalugcoldparadiseres:33|optionalmultiregionres:27",
+  "cdn_url"                    : "https://dl.cdn.freefiremobile.com/live/ABHotUpdates/",
+  "abhotupdate_cdn_url"        : "https://core-tata.freefireind.in/live/ABHotUpdates/",
+  "backup_cdn_url"             : "https://dl.cdn.freefiremobile.com/live/ABHotUpdates/",
+  "server_url"                 : "https://krx-server.onrender.com/",
+  "is_review_server"           : false,
+  "appstore_url"               : "https://ffdownload.freefireindiamobile.com",
+  "backup_appstore_url"        : "",
+  "force_to_restart_app"       : false,
+  "country_code"               : "IN",
+  "gdpr_version"               : 0,
+  "client_ip"                  : "152.56.128.118",
+  "maintenance_announcement"   : null,
+  "maintenance_region"         : null,
+  "need_check_ip_list"         : [
+    "103.16.33.109"
+  ],
+  "network_log_server"         : "https://indnetwork.ggblueshark.com/",
+  "web_log_server"             : "https://networkselftest.ff.garena.com/api/",
+  "login_failed_count"         : 2,
+  "test_url"                   : "",
+  "img_cdn_url"                : "https://dl-tata.freefireind.in/common/",
+  "core_url"                   : "csoversea.castle.freefiremobile.com",
+  "core_ip_list"               : [
+    "0.0.0.0",
+    "50.109.27.134",
+    "129.226.2.163",
+    "129.226.1.13",
+    "129.226.1.16"
+  ],
+  "is_update_btn_show"         : false,
+  "is_use_multi_download"      : true,
+  "use_login_optional_download" : true,
+  "use_background_download"     : false,
+  "use_background_download_lobby" : false,
+  "use_backgound_download_mem_thredshold" : 2.79999995231628,
+  "garena_login"                          : false,
+  "garena_hint"                           : false,
+  "enable_clear_mem_when_autopause"       : true,
+  "space_required_in_GB"                  : 1.5,
+  "gop_url"                               : "",
+  "login_download_optionalpack"           : "optionalclothres:shaders|optionalpetres:optionalpetres_commonab_shader|optionallobbyres:",
+  "gamevar"                               : "var_name,comment,var_type,var_value,var_region,var_platform\nvar_name,comment,var_type,var_value,var_region,var_platform\nLoadGppLibSOToABHotUpdate,LoadGppLibSOToABHotUpdate,bool,true,,\nEnableReplaceGGPSO,EnableReplaceGGPSO,bool,true,,\nEnableReplaceGGPSO_2022,EnableReplaceGGPSO_2022,bool,true,,\nDelGameObjectTypeSet,DelGameObjectTypeSet,int,0,,ios\nUseCompactForBaseObjectMgr,UseCompactForBaseObjectMgr,int,0,,ios\nEnable2018ABstreamed,Enable2018ABstreamed,bool,false,,ios\n",
+  "latest_release_version"                : "OB53",
+  "use_multithread_hash"                  : true,
+  "should_check_ab_load"                  : false,
+  "should_check_ab_exist"                 : true,
+  "use_regional_gamevar"                  : true,
+  "enable_hash_pdcache"                   : true,
+  "device_whitelist_priority"             : 0,
+  "quality_level"                         : 0,
+  "graphic_level"                         : 0,
+  "show_high_framerate_UI"                : false,
+  "high_frame_default"                    : 0,
+  "resolution_reduceRate_blit_type"       : null,
+  "device_whitelist_sp_priority"          : 0,
+  "apply_skin"                            : 0,
+  "enable_reduce_rate"                    : false,
+  "enable_min_resolution_height"          : false,
+  "enable_min_height"                     : false,
+  "enable_unmap_web_view_vm"              : false,
+  "device_whitelist_version"              : "",
+  "device_whitelist_sp_version"           : "",
+  "whitelist_mask"                        : 0,
+  "whitelist_info"                        : "",
+  "whitelist_sp_mask"                     : 0,
+  "whitelist_sp_info"                     : "",
+  "force_refresh_restype"                 : "optionalavatarres",
+  "should_check_ab_size"                  : true,
+  "ggp_url"                               : "krx-server.onrender.com",
+  "abhotupdate_check"                     : "cache_res;assetindexer;SH-Gpp;assembly-cssharp-patch",
+  "hotfile_force_update"                  : true,
+  "multi_region"                          : ""
+}<?php
+header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store');
+header('Access-Control-Allow-Origin: *');
+
+$file = __DIR__ . '/version.json';
+
+if (!is_readable($file)) {
+    http_response_code(500);
+    echo json_encode(['code' => 1, 'error' => 'version.json missing']);
+     $data = json_decode(file_get_contents($file), true);
+$data['client_ip'] = $_SERVER['REMOTE_ADDR'];
+echo json_encode($data, JSON_UNESCAPED_SLASHES);
